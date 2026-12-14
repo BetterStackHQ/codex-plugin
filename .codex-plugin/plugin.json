@@ -1,7 +1,7 @@
 {
   "name": "betterstack",
-  "version": "3.1.1",
-  "description": "Cloud hosting, observability, error tracking, real user monitoring and incident management.",
+  "version": "3.1.2",
+  "description": "Cloud hosting, observability, error tracking, real user monitoring, incident management, AI SRE and an MCP server.",
   "author": {
     "name": "Better Stack, Inc.",
     "email": "hello@betterstack.com",
@@ -83,7 +83,7 @@
   "interface": {
     "displayName": "Better Stack",
     "shortDescription": "Cloud, logs, errors, incidents",
-    "longDescription": "Cloud hosting, observability, error tracking, real user monitoring and incident management.",
+    "longDescription": "Cloud hosting, observability, error tracking, real user monitoring, incident management, AI SRE and an MCP server.",
     "developerName": "Better Stack, Inc.",
     "category": "Developer Tools",
     "capabilities": ["Read", "Write"],
